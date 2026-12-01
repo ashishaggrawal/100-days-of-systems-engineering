@@ -1,0 +1,22 @@
+	# Compiled files
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Build directories
+build/
+bin/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Vim temporary files
+*.swp
+*.swo
+
+# Environment variables
+.env:
